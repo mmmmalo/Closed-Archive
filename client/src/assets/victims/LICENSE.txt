@@ -1,0 +1,34 @@
+Victim character models — Grab3D (CC0 1.0 Universal)
+====================================================
+
+All four rigged GLB models in this folder are published by Grab3D under
+CC0 1.0 Universal (Public Domain Dedication), free for personal and
+commercial use without attribution. No login is required to download.
+
+License: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+License page: https://grab3d.com/license/
+
+Source pages and files
+----------------------
+victim-zhou.glb — "Teacher" (older man, tweed jacket)
+  Page: https://grab3d.com/models/characters/teacher/
+  File: https://grab3d.com/dl/teacher-rigged/teacher-rigged.glb
+
+victim-shao.glb — "Casual Man" (olive bomber jacket, jeans)
+  Page: https://grab3d.com/models/characters/man/
+  File: https://grab3d.com/dl/man-rigged/man-rigged.glb
+
+victim-he.glb — "Man in T-Shirt and Jeans"
+  Page: https://grab3d.com/models/characters/man-in-t-shirt/
+  File: https://grab3d.com/dl/man-in-t-shirt-rigged/man-in-t-shirt-rigged.glb
+
+victim-lu.glb — "Businessman" (navy three-piece suit)
+  Page: https://grab3d.com/models/characters/businessman/
+  File: https://grab3d.com/dl/businessman-rigged/businessman-rigged.glb
+
+Origin / AI disclosure
+----------------------
+Grab3D states its models are AI-assisted (base mesh and textures generated
+with AI image-to-3D tools, then cleaned up, scaled, textured and checked in
+Blender). Each rigged GLB includes a walk/run animation rig; the game uses
+the rig only to pose the victim models.

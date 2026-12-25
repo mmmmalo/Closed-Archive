@@ -1,0 +1,13 @@
+Poly Haven textures — CC0 1.0 (public domain)
+
+Source: https://polyhaven.com/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Assets used:
+- blue_metal_plate (diffuse / roughness / normal-OpenGL 1K)
+- metal_plate_02 (diffuse / roughness / normal-OpenGL 1K)
+- plywood (diffuse / roughness / normal-OpenGL 1K)
+- snow_02 (diffuse / roughness / normal-OpenGL 1K)
+- concrete_floor_02 (diffuse / roughness / normal-OpenGL 1K)
+
+These maps are bundled locally under client/src/assets/textures for the 3D scene materials.

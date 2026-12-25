@@ -1,0 +1,8 @@
+Terminal typefaces (SIL Open Font License 1.1)
+- Share Tech Mono — Copyright (c) 2012, Carrois Apostrophe (carrois.com).
+  Used for terminal headings / labels / mono body.
+- VT323 — Copyright (c) 2011, Peter Hull.
+  Used for CRT-style display type (FDI logo, boot badge, kickers).
+Both downloaded from Fontsource (fontsource.org) as latin-400 woff2 and
+self-hosted in client/src/assets/fonts/. OFL permits free use, modification
+and redistribution; fonts are not sold standalone.

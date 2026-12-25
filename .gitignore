@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+tmp/
+*.log
+*.tsbuildinfo
+.DS_Store
+client/public/offline/
+client/public/single/
+
+# 本地工具/记忆文件（不纳入仓库）
+.agent/
+.agent-memory/
+.spark/
+.spark_project

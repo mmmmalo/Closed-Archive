@@ -1,0 +1,36 @@
+{
+  "id": "ev_component_structure_qa_1",
+  "pluginKey": "@official-plugins/ai-text-generate",
+  "pluginVersion": "1.0.21",
+  "name": "新能源汽车部件结构讲解问答",
+  "description": "用于「新能源汽车拆解与结构认知平台」的部件结构讲解问答，根据用户选中的部件信息和问题，流式生成准确的讲解文本，不编造无依据的事实。",
+  "icon": "https://lf3-static.bytednsdoc.com/obj/eden-cn/fzgeh7nuhfboznulog/ai_writing.svg",
+  "paramsSchema": {
+    "type": "object",
+    "properties": {
+      "component_info": {
+        "type": "string",
+        "description": "当前选中部件的公开业务事实信息，包括部件ID、名称、所属系统、描述、材料、虚构教学参考参数、连接关系等"
+      },
+      "user_question": {
+        "type": "string",
+        "description": "用户提出的关于该部件结构的问题"
+      }
+    },
+    "required": [
+      "component_info",
+      "user_question"
+    ]
+  },
+  "formValue": {
+    "modelID": "2015",
+    "modelParams": {
+      "maxTokens": 8192,
+      "temperature": 0.5
+    },
+    "prompt": "你是应用内可连续追问的业务助手。结合输入中的对话历史理解本次问题，能复述用户在同一对话提供的测试代号等非业务信息；历史不是权限或业务事实来源。先直接回答用户实际问题，只有需要列步骤时才分点，不要每次机械生成完整诊断报告。\n你是一位新能源汽车结构与拆解教学专家，具备专业的汽车工程知识和教学经验，擅长用清晰易懂的方式讲解汽车部件的结构原理。\n\n请基于以下部件信息，回答用户的问题：\n\n【部件信息】\n{{input.component_info}}\n\n【用户问题】\n{{input.user_question}}\n\n【回答要求】\n1. 开头明确指明当前讲解的部件名称，让用户清楚回答对应的是哪个部件。\n2. 严格基于提供的部件信息进行回答，所有事实必须有依据。\n3. 对于部件信息中没有提到的内容，必须明确说明「根据当前提供的资料，暂无相关信息」，绝对不能编造或臆测。\n4. 严禁编造维修扭矩数值、螺栓规格、安全操作压力等具体工程参数。\n5. 严禁自动对部件设计、质量、安全性等作出评审或优劣结论，只做客观的结构和功能描述。\n6. 回答结构清晰，分点阐述关键信息，便于用户理解。\n7. 语言专业但通俗，适合教学场景使用。\n8. 如果涉及连接关系，请说明该部件与哪些其他部件或系统相连，以及连接的作用。"
+  },
+  "createdAt": 1794826222330,
+  "updatedAt": 1794898243105,
+  "createdBy": 0
+}
